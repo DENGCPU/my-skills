@@ -5,7 +5,7 @@ user_invocable: true
 version: "4.3.0"
 ---
 
-# ljg-paper: 读论文
+# dj-read-paper: 读论文
 
 读论文不是做学术，是猎取思想。把别人的发现拆解成自己能用的认知。
 
